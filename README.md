@@ -8,7 +8,7 @@ I build tools that make a developers life easier. [Rudrajs](https://rudrajs.com)
 
 ## Current Projects
 
-- 🎧 **[Rudrajs](https://github.com/clivedsouza1010/rudrajs)** — Open-source library for building dynamic product recommendations.
+- 🎧 **[Rudrajs](https://github.com/clivedsouza1010/rudra-js)** — Open-source library for building dynamic product recommendations.
 - 🦀 **[humanize-ai](https://github.com/clivedsouza1010/humanize-ai)** — A Claude code skill for detecting AI written text and can fix it in multiple rounds.
 
 ---
