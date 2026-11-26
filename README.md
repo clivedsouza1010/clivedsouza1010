@@ -44,7 +44,7 @@ I build tools that make a developers life easier. [Rudrajs](https://rudrajs.com)
 
 ## 📫 Connect
 
-- 🐦 **Twitter/X**: [@jiayuan_jy](https://x.com/clivefd)
+- 🐦 **Twitter/X**: [@clivefd](https://x.com/clivefd)
 - 🌐 **Website**: [Rudrajs](https://rudrajs.com)
 
 ---
